@@ -1,0 +1,6 @@
+{
+  "name": "Absolute OS",
+  "description": "Privacy-first minimalist OS launcher with real .ovpn profile parser, dot-matrix VPN map, analytics bento widgets, firewall log, and encrypted mini apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
